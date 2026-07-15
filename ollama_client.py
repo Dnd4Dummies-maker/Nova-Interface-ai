@@ -86,3 +86,10 @@ class OllamaClient:
             return True
         except Exception:
             return False
+    
+    def get_models(self) -> list[str]:
+        try:
+            models = self.client.list()
+            return [m["name"] for m in models.get("models", [])]
+        except:
+            return []
