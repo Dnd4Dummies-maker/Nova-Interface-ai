@@ -1,0 +1,11 @@
+ollama
+rich
+edge-tts
+sounddevice
+numpy
+faster-whisper
+duckduckgo-search
+fastapi
+uvicorn
+websockets
+Pillow
